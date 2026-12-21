@@ -126,6 +126,23 @@ docker build -t result-storage:latest .
 - The app no longer requires static S3 keys. On AWS it will use the App Runner instance role automatically.
 - Bucket auto-creation is off by default because production buckets should be created and permissioned outside the app.
 
+## Citation
+
+If you use this harness, please cite the GauntletBench paper:
+
+```bibtex
+@inproceedings{vysotskyi2027gauntlet,
+  title     = {Running the Gauntlet: Hard Agentic Tasks},
+  author    = {Vysotskyi, Mykola and Lin, Runqi and Biziel, Grzegorz and Zakrzewski, Michal and
+               Montagna, Sebastian and Rynczak, Damian and Padarha, Shreyansh and Alhamoud, Kumail and
+               Fu, Zihao and Lugoloobi, William and Rawal, Kai and Yershova, Hanna and Rumezhak, Taras and
+               Li, Guohao and Barez, Fazl and Wu, Baoyuan and Drohomirecki, Arkadiusz and Russell, Chris and
+               Summerfield, Christopher and Mahdi, Adam and Karpiv, Volodymyr and Torr, Philip and Bibi, Adel},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}
+```
+
 ## License
 
 Released under the [Apache License 2.0](LICENSE).
