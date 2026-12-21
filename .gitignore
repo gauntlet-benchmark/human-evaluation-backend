@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.env
+.venv/
+.DS_Store
+*.sh
+human-eval-harness-frontend/
+
+# Task files are deployment-specific and are not published with this repo.
+tasks/*.yaml
+!tasks/example.yaml

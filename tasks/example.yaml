@@ -1,0 +1,31 @@
+# Placeholder task file showing the expected format.
+# The file name (without .yaml) must match an APP_NAME in AUTH_CODE_MAP.
+# Replace it with your own task files; see "Task files" in the README.
+test_cases:
+- id: tc_example_001
+  difficulty_level: easy
+  prompt: |-
+    # Add a To-Do Item
+
+    ## GOAL
+    Create a new to-do item named "Buy milk" and mark it as done.
+
+    # RESULT FORMAT
+    ```json
+    {"answer": "done"}
+    ```
+  gt: {}
+- id: tc_example_002
+  difficulty_level: easy
+  prompt: |-
+    # Count Open Items
+
+    ## GOAL
+    Report how many to-do items are not marked as done.
+
+    # RESULT FORMAT
+    ```json
+    {"answer": <number>}
+    ```
+  gt:
+    answer: 3
